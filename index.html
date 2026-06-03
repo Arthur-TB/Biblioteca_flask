@@ -1,0 +1,54 @@
+{% extends 'base.html' %}
+
+{% block titulo %}
+    <title>Minha página</title>
+{% endblock %}
+
+{% block hello %}
+
+
+    <h1>Hello, World!</h1>
+    <p>
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Hic, eligendi qui
+    </p>
+    <table class="table">
+        <thead>
+            <tr>
+                {% for key in biblioteca[0].keys() %}
+                    <th scope="col">
+                        {% if key == 'isbn' %}
+                            ISBN
+                        {% elif key == 'titulo' %}
+                            Título
+                        {% elif key == 'autor' %}
+                            Autor
+                        {% elif key == 'genero' %}
+                            Gênero
+                        {% elif key == 'ano_publicacao' %}
+                            Ano de Publicação
+                        {% elif key == 'editora' %}
+                            Editora
+                        {% elif key == 'paginas' %}
+                            Páginas
+                        {% elif key == 'status' %}
+                            Status
+                        {% elif key == 'localizacao' %}
+                            Localização
+                        {% else %}
+                            {{ key }}
+                        {% endif %}
+                    </th>
+                {% endfor %}
+            </tr>
+        </thead>
+        <tbody class="table-group-divider">
+            {% for livro in biblioteca %}
+                <tr>
+                    {% for value in livro.values() %}
+                        <td>{{ value }}</td>
+                    {% endfor %}
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+{% endblock %}
