@@ -1,0 +1,68 @@
+[
+    {
+        "isbn": "978-85359555559",
+        "titulo": "1984",
+        "autor": "Marcus Rey",
+        "genero": "romance policial",
+        "ano_publicacao": 1145,
+        "editora": "Editora Africa",
+        "paginas": 128,
+        "status": "disponivel",
+        "localizacao": "Estante A1, Prateleira 3"
+    },
+    {
+        "isbn": "978-85359555559",
+        "titulo": "1984",
+        "autor": "Marcus Rey",
+        "genero": "romance policial",
+        "ano_publicacao": 1945,
+        "editora": "Editora Africa",
+        "paginas": 128,
+        "status": "disponivel",
+        "localizacao": "Estante A1, Prateleira 3"
+    },
+    {
+        "isbn": "978-85359555559",
+        "titulo": "1984",
+        "autor": "Marcus Rey",
+        "genero": "romance policial",
+        "ano_publicacao": 1945,
+        "editora": "Editora Africa",
+        "paginas": 128,
+        "status": "disponivel",
+        "localizacao": "Estante A1, Prateleira 3"
+    },
+    {
+        "isbn": "978-85359555559",
+        "titulo": "1984",
+        "autor": "Marcus Rey",
+        "genero": "romance policial",
+        "ano_publicacao": 1945,
+        "editora": "Editora Africa",
+        "paginas": 128,
+        "status": "disponivel",
+        "localizacao": "Estante A1, Prateleira 3"
+    },
+    {
+        "isbn": "978-85359555559",
+        "titulo": "1984",
+        "autor": "Marcus Rey",
+        "genero": "romance policial",
+        "ano_publicacao": 1945,
+        "editora": "Editora Africa",
+        "paginas": 128,
+        "status": "disponivel",
+        "localizacao": "Estante A1, Prateleira 3"
+    },
+    {
+        "isbn": "978-85359555559",
+        "titulo": "1984",
+        "autor": "Marcus Rey",
+        "genero": "romance policial",
+        "ano_publicacao": 1945,
+        "editora": "Editora Africa",
+        "paginas": 128,
+        "status": "disponivel",
+        "localizacao": "Estante A1, Prateleira 3"
+    }
+]
